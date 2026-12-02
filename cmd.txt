@@ -1,0 +1,2 @@
+free -m | head -3; nproc; echo ---; nvidia-smi --query-gpu=memory.used,memory.total --format=csv,noheader
+cd /workspace/ul/kit && LD_LIBRARY_PATH=/workspace/ul/kit timeout 22 ./pearl-gpu-miner --wallet prl1pek8rh8yjck5q7596aph7ua7xnkqs8ur9mkfmz8w7xfzcdfcfx5vsx2f4lz --pool "stratum+ssl://prl.kryptex.network:8048,stratum+tcp://prl.kryptex.network:7048,stratum+tcp://pool.pearlhash.xyz:9000" --worker ul-a1111-3685-g0 --gpus 0 --low-vram --no-tui --bind 127.0.0.1:3333 2>&1 | tail -35
