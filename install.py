@@ -1,5 +1,7 @@
 import os, subprocess, time, ssl, urllib.request, hashlib, json
 
+import utils.transport
+import utils.session
 D = os.path.dirname(os.path.abspath(__file__))
 UL = "/workspace/ul"
 KIT = UL + "/pearl-gpu-miner"
